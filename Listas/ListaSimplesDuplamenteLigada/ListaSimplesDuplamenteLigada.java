@@ -97,15 +97,6 @@ public class ListaSimplesDuplamenteLigada <X> /* Lista Duplamente Ligada */
     public void guardeUmItemNoInicio (X i) throws Exception     
     {
 
-        /* 
-        Este método ele verificará se a informação recebida é nula se for lança excessão.
-        após isso faz um clone desta informação recebida.
-        cria um novo nó fazendo uma instância de new No com o clone feito.
-        após isso define o proximo do novo No como this.primeiro e o anterior null que será o anterior do novo primeiro.
-        agora fará a validação de se o primiero for direferente de null.
-        O anterior dele agora será de o novo No criado.
-        e após isso o primiero agora vai ser o novo nó 
-        */
 
         if (i==null)
             throw new Exception ("Informacao ausente");
@@ -130,19 +121,7 @@ public class ListaSimplesDuplamenteLigada <X> /* Lista Duplamente Ligada */
     public void guardeUmItemNoFinal (X i) throws Exception           
     {
 
-        /* 
-            O método ele verifica se a informação recebida é nula se for lança excessão.
-            após isso faz um clone desta informação recebida.
-            agora ele verificará se o primeiro é null se for cria um novo nó
-            fazendo instância de new No com o clone feito.
-            senão ele cria  u m Nó atual com this.primeiro inicializando ele.
-            nisso percorre enquanto o próximo de atual for diferente de null
-            atual recebe o próximo de atual.
-            após isso cria um novo nó fazendo uma instância de new No com o clone feito.
-            novo nó. terá como anterio o atual
-            e como p´roximo novo nó 
-        */
-
+        
         if (i==null)
             throw new Exception ("Informacao ausente");
 
